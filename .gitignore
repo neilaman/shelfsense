@@ -1,0 +1,22 @@
+# Secrets and local config
+config.php
+.env
+.env.*
+*.pem
+*.key
+
+# User uploads (keep the .htaccess that blocks direct access)
+uploads/*
+!uploads/.htaccess
+
+# Database dumps / backups
+*.sql.bak
+*.dump
+*.sqlite
+*.sqlite3
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
